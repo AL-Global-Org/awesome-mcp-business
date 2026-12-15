@@ -121,6 +121,7 @@ Campaigns, email, advertising, SEO and product analytics.
 
 - [Ahrefs MCP](https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp) 🏢 ☁️ — Hosted Ahrefs MCP server connecting Ahrefs data to tools such as ChatGPT, Claude and Copilot, available on Lite and higher plans.
 - [Amplitude MCP Server](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) 🏢 ☁️ — Amplitude's OAuth-based MCP server that reads and writes charts, dashboards, experiments, cohorts, events and properties from natural-language prompts.
+- [FairValid MCP server](https://fairvalid.com/help/mcp) 🏢 ☁️ — Hosted MCP server for verifying supplied email addresses and retrieving job results from a FairValid account, with OAuth or API-key authentication and 300 monthly free credits shared with FairMatch before paid additional use.
 - [Google Ads MCP server](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server) 🏢 🏠 — Google's developer guide for configuring and running the Google Ads MCP server locally.
 - [Google Analytics MCP server](https://github.com/googleanalytics/google-analytics-mcp) 🏢 🟢 — Google's MCP server that lets AI assistants query Google Analytics reports, realtime data and account and property information.
 - [Improvado MCP server](https://improvado.io/docs-section-topic/improvado-mcp) 🏢 ☁️ - Hosted OAuth MCP server for querying connected advertising, analytics, and CRM data from an Improvado workspace.
