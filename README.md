@@ -123,6 +123,7 @@ Campaigns, email, advertising, SEO and product analytics.
 - [Amplitude MCP Server](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) 🏢 ☁️ — Amplitude's OAuth-based MCP server that reads and writes charts, dashboards, experiments, cohorts, events and properties from natural-language prompts.
 - [Google Ads MCP server](https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server) 🏢 🏠 — Google's developer guide for configuring and running the Google Ads MCP server locally.
 - [Google Analytics MCP server](https://github.com/googleanalytics/google-analytics-mcp) 🏢 🟢 — Google's MCP server that lets AI assistants query Google Analytics reports, realtime data and account and property information.
+- [Improvado MCP server](https://improvado.io/docs-section-topic/improvado-mcp) 🏢 ☁️ - Hosted OAuth MCP server for querying connected advertising, analytics, and CRM data from an Improvado workspace.
 - [Klaviyo MCP server](https://developers.klaviyo.com/en/docs/klaviyo_mcp_server) 🏢 ☁️ — Klaviyo's MCP server connects AI clients to Klaviyo data through its APIs.
 - [Mailchimp MCP server](https://mailchimp.com/integrations/mailchimp-mcp/) 🏢 ☁️ — Mailchimp's MCP server for asking about campaign and audience performance, segmenting contacts and drafting campaigns; features vary by plan.
 - [Meta Ads MCP server](https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview) 🏢 — Overview of Meta's Ads MCP server in Meta for Developers' ads AI connectors documentation.
