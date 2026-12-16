@@ -132,6 +132,7 @@ Campaigns, email, advertising, SEO and product analytics.
 - [Mixpanel MCP Server](https://docs.mixpanel.com/docs/mcp) 🏢 ☁️ — Mixpanel's MCP server uses each user's own Mixpanel credentials, so existing project permissions apply; organization admins can disable it.
 - [PostHog MCP server](https://posthog.com/docs/model-context-protocol) 🏢 ☁️ — PostHog's MCP server, with tools for dashboards, notebooks, cohorts, alerts and more; some AI-powered tools are billed as PostHog AI spend.
 - [Robot Speed MCP server](https://www.robot-speed.com/mcp) 🏢 🟢 ☁️ — Robot Speed's hosted MCP server for SEO audits, page speed, meta tags, broken links, schema and AI visibility checks, with a free endpoint that needs no account and is rate-limited and read-only.
+- [SeedTopic MCP Server](https://seedtopic.com/api-docs?lang=en#mcp) 🏢 🟢 🏠 — Official zero-dependency Python 3.10+ stdio MCP server for subreddit rule pre-checks, 3-tier deletion-risk advisories, and compliant Reddit publishing; includes an offline zero-key `--demo` mode (read-only) before optional pay-as-you-go publishing.
 - [Semrush MCP](https://developer.semrush.com/api/basics/semrush-mcp/) 🏢 ☁️ — Semrush's MCP for pulling Semrush data through AI agents, for example to find competitor domains.
 
 ## HR & Recruiting
