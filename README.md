@@ -65,6 +65,7 @@ Bookkeeping, payments, spend management and invoicing.
 - [Square MCP server](https://developer.squareup.com/docs/mcp) 🏢 ☁️ 🏠 — Square's MCP server, currently in beta, which can be used as a remote server hosted by Block or run locally.
 - [Stripe MCP server](https://docs.stripe.com/mcp) 🏢 ☁️ — Stripe's MCP server provides tools AI agents can use to interact with the Stripe API and search Stripe's knowledge base, including documentation and support articles.
 - [Xero MCP Server](https://github.com/XeroAPI/xero-mcp-server) 🏢 🟢 🏠 — Xero's server bridging the MCP protocol and Xero's API, covering contacts, the chart of accounts and invoices, with OAuth2 custom connections.
+- [XRechnung Pro MCP server](https://xrechnung-pro.de/ki-agenten) 🏢 ☁️ — XRechnung Pro's remote server lets AI assistants create and validate German e-invoices (XRechnung and ZUGFeRD), usable without an API key for three invoices per month.
 
 ## Helpdesk & Support
 
