@@ -121,6 +121,7 @@ Stores, catalogs, orders and customers.
 
 Campaigns, email, advertising, SEO and product analytics.
 
+- [Adspy MCP server](https://www.adspy.sh/connect) 🏢 ☁️ — Adspy's hosted MCP server for searching brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from AI assistants, with OAuth or API-key sign-in; requires a paid plan (from $19 a month) after a 3-day free trial that needs a card.
 - [Ahrefs MCP](https://help.ahrefs.com/en/articles/13913559-getting-started-with-ahrefs-mcp) 🏢 ☁️ — Hosted Ahrefs MCP server connecting Ahrefs data to tools such as ChatGPT, Claude and Copilot, available on Lite and higher plans.
 - [Amplitude MCP Server](https://amplitude.com/docs/amplitude-ai/amplitude-mcp) 🏢 ☁️ — Amplitude's OAuth-based MCP server that reads and writes charts, dashboards, experiments, cohorts, events and properties from natural-language prompts.
 - [FairValid MCP server](https://fairvalid.com/help/mcp) 🏢 ☁️ — Hosted MCP server for verifying supplied email addresses and retrieving job results from a FairValid account, with OAuth or API-key authentication and 300 monthly free credits shared with FairMatch before paid additional use.
