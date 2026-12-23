@@ -59,6 +59,7 @@ Connect an assistant to contacts, companies, deals and pipelines.
 
 Bookkeeping, payments, spend management and invoicing.
 
+- [All AI Data API](https://allai-api.allaihq.workers.dev) 🏢 ☁️ — All AI LLC's hosted remote MCP server and API lets AI assistants generate invoice and quote PDFs, fill templates, create SEPA and NACHA payment files, validate IBANs and VAT numbers, and run business calculators; 3 free trial calls a day, then prepaid credits or x402 USDC on Base.
 - [Brex MCP](https://developer.brex.com/docs/mcp) 🏢 ☁️ — Brex's MCP server lets AI assistants work with a Brex account: expenses, users, cards, banking transactions and bills, with each user connecting through their own credentials.
 - [PayPal MCP server](https://developer.paypal.com/ai-tools/mcp-server) 🏢 ☁️ 🏠 — PayPal's MCP server for merchants, available to run locally or as a remote server that keeps a single login across devices.
 - [QuickBooks Online MCP Server](https://github.com/intuit/quickbooks-online-mcp-server) 🏢 🟢 🏠 — Intuit's server that exposes QuickBooks Online features as MCP tools; it requires registering an app in the Intuit Developer Portal.
