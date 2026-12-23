@@ -100,6 +100,7 @@ Tasks, projects, boards, wikis and issue tracking.
 
 Files, folders and agreements. Google Drive and SharePoint content is reachable through the Google Workspace and Work IQ entries under Communication.
 
+- [ALL AI FORMS](https://allaiforms.com/developers/) 🏢 ☁️ — ALL AI FORMS's hosted remote MCP server and free read-only catalog API let AI assistants search 7,727 blank U.S. government and court forms, contract templates and guides, with official source links.
 - [Box MCP server](https://developer.box.com/guides/box-mcp) 🏢 ☁️ — Box's hosted MCP endpoint, through which agents call Box tools such as search, Box AI and folders; you connect to it rather than running the server yourself.
 - [Docusign MCP Server](https://www.docusign.com/blog/docusign-mcp-server-general-availability) 🏢 ☁️ — Docusign's announcement that its MCP server is generally available, for sending, tracking, searching and analyzing agreements from AI agents.
 - [Dropbox remote MCP server](https://help.dropbox.com/integrations/connect-dropbox-mcp-server) 🏢 ☁️ — Dropbox's remote MCP server, in beta, for accessing files, folders and supported Dropbox Paper docs from clients such as Cursor, Claude or ChatGPT.
